@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/700.css';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --shadow-glow-critical: 0 0 20px rgba(244, 63, 94, 0.6), 0 0 40px rgba(244, 63, 94, 0.4);
+  --shadow-glow-high: 0 0 15px rgba(245, 158, 11, 0.4);
+}
+
+@layer base {
+  body {
+    background-color: #09090b;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@utility glassmorphism {
+  background-color: color-mix(in srgb, white 5%, transparent);
+  backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in srgb, white 10%, transparent);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+@utility bg-background {
+  background-color: #09090b;
+}
